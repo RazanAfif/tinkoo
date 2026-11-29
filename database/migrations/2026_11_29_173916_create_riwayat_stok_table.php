@@ -9,10 +9,10 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('riwayat_stok', function (Blueprint $table) {
-            $table->id('id_riwayat');
-            $table->unsignedBigInteger('id_produk');
-            $table->unsignedBigInteger('id_admin');
-            $table->unsignedBigInteger('id_analitik')->nullable();
+            $table->increments('id_riwayat');
+            $table->unsignedInteger('id_produk');
+            $table->unsignedInteger('id_admin');
+            $table->unsignedInteger('id_analitik')->nullable();
             $table->enum('jenis_pergerakan', ['masuk', 'keluar', 'penyesuaian']);
             $table->integer('jumlah');
             $table->dateTime('tanggal')->useCurrent();

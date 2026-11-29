@@ -9,8 +9,8 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('kategori', function (Blueprint $table) {
-            $table->id('id_kategori');
-            $table->unsignedBigInteger('id_admin');
+            $table->increments('id_kategori');
+            $table->unsignedInteger('id_admin');
             $table->string('nama_kategori', 100);
             $table->timestamps();
 

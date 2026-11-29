@@ -9,8 +9,8 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('pembayaran', function (Blueprint $table) {
-            $table->id('id_pembayaran');
-            $table->unsignedBigInteger('id_pesanan')->unique();
+            $table->increments('id_pembayaran');
+            $table->unsignedInteger('id_pesanan')->unique();
             $table->string('metode_pembayaran', 50);
             $table->decimal('jumlah_bayar', 15, 2);
             $table->enum('status', ['menunggu', 'berhasil', 'gagal', 'kadaluarsa'])->default('menunggu');
