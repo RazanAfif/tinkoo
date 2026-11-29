@@ -9,10 +9,10 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('pesanan', function (Blueprint $table) {
-            $table->id('id_pesanan');
-            $table->unsignedBigInteger('id_customer');
-            $table->unsignedBigInteger('id_admin')->nullable();
-            $table->unsignedBigInteger('id_analitik')->nullable();
+            $table->increments('id_pesanan');
+            $table->unsignedInteger('id_customer');
+            $table->unsignedInteger('id_admin')->nullable();
+            $table->unsignedInteger('id_analitik')->nullable();
             $table->dateTime('tanggal_pesanan')->useCurrent();
             $table->decimal('total_harga', 15, 2)->default(0.00);
             $table->enum('status', ['pending', 'diproses', 'dikirim', 'selesai', 'dibatalkan'])->default('pending');

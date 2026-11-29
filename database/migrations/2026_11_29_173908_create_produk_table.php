@@ -9,9 +9,9 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('produk', function (Blueprint $table) {
-            $table->id('id_produk');
-            $table->unsignedBigInteger('id_kategori');
-            $table->unsignedBigInteger('id_admin');
+            $table->increments('id_produk');
+            $table->unsignedInteger('id_kategori');
+            $table->unsignedInteger('id_admin');
             $table->string('kode_produk', 50)->unique();
             $table->string('nama_produk', 150);
             $table->decimal('harga', 15, 2);

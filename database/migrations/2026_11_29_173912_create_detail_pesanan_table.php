@@ -9,9 +9,9 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('detail_pesanan', function (Blueprint $table) {
-            $table->id('id_detail');
-            $table->unsignedBigInteger('id_pesanan');
-            $table->unsignedBigInteger('id_produk');
+            $table->increments('id_detail');
+            $table->unsignedInteger('id_pesanan');
+            $table->unsignedInteger('id_produk');
             $table->integer('jumlah');
             $table->decimal('harga_satuan', 15, 2);
             $table->decimal('subtotal', 15, 2);

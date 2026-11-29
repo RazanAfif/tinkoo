@@ -9,7 +9,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('customers', function (Blueprint $table) {
-            $table->unsignedBigInteger('id_user')->primary();
+            $table->unsignedInteger('id_user')->primary();
             $table->string('no_hp', 20);
             $table->text('alamat');
             $table->timestamps();
