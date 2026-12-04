@@ -9,7 +9,7 @@ buat pweb
 * **Backend:** PHP ^8.2, Laravel 12.x
 * **Frontend:** Blade Template, [HTML/CSS/Tailwind/Bootstrap]
 * **Database:** MySQL
-* **Tools:** Composer, Git & GitHub, XAMPP / Laragon
+* **Tools:** Composer, Git & GitHub, XAMPP / Laragon jsjsjsjs
 
 ---
 
@@ -21,3 +21,5 @@ Ikuti langkah berikut setelah melakukan *clone* repository agar proyek dapat ber
    ```bash
    git clone [https://github.com/USERNAME/tinkoo.git](https://github.com/USERNAME/tinkoo.git) (masukin username kalian)
    cd tinkoo
+
+#hallo
